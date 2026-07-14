@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    # 生产环境连接信息（部署时改成实际值，或通过环境变量覆盖）
+    url: jdbc:mysql://127.0.0.1:3306/course_platform?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
+    username: root
+    password: ${DB_PASSWORD:please-change-me}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  data:
+    redis:
+      host: ${REDIS_HOST:127.0.0.1}
+      port: ${REDIS_PORT:6379}
+      password: ${REDIS_PASSWORD:}
+
+logging:
+  level:
+    com.edu.course: INFO

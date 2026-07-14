@@ -1,0 +1,103 @@
+// ============================================================
+// 设计 Token（严格按前端样式提示词 §2 锁定）
+// 所有 SCSS 文件 @use 此文件，禁止散落写值
+// ============================================================
+
+// === 品牌色（学术蓝 #2563EB） ===
+$color-primary: #2563EB;
+$color-primary-hover: #1D4ED8;
+$color-primary-active: #1E40AF;
+$color-primary-50: #EFF6FF;
+$color-primary-100: #DBEAFE;
+$color-primary-200: #BFDBFE;
+$color-primary-light: $color-primary-100; // 别名，向后兼容
+
+// === 中性色（Slate 系，统一冷调） ===
+$color-bg-page: #F8FAFC;       // 页面背景
+$color-bg-card: #FFFFFF;       // 卡片 / 表面背景
+$color-bg-hover: #F1F5F9;      // 行 hover / 弱底色
+$color-bg-disabled: #F1F5F9;   // 禁用态
+
+$color-border-base: #E2E8F0;   // 默认描边
+$color-border-light: #F1F5F9;  // 弱描边（分割线）
+$color-border-strong: #CBD5E1; // 强描边（输入框 hover）
+
+$color-text-primary: #0F172A;   // 主文字（slate-900）
+$color-text-regular: #334155;  // 常规文字（slate-700）
+$color-text-secondary: #64748B;// 次要文字（slate-500）
+$color-text-tertiary: #94A3B8; // 三级文字（slate-400），向后兼容
+$color-text-placeholder: #94A3B8; // 输入占位
+$color-text-disabled: #CBD5E1;
+
+// === 状态色（克制版） ===
+$color-success: #10B981;
+$color-success-bg: #ECFDF5;
+$color-warning: #F59E0B;
+$color-warning-bg: #FFFBEB;
+$color-danger: #EF4444;
+$color-danger-bg: #FEF2F2;
+$color-info: #0EA5E9;
+$color-info-bg: #F0F9FF;
+
+// === 反白文字（用于主色背景上） ===
+$color-text-on-primary: #FFFFFF;
+
+// === 字体 ===
+$font-family-base: "Inter", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+$font-family-mono: "JetBrains Mono", "Fira Code", "Source Code Pro", monospace;
+
+$font-size-xs: 12px;
+$font-size-sm: 13px;
+$font-size-base: 14px;
+$font-size-md: 15px;
+$font-size-lg: 16px;
+$font-size-xl: 18px;
+$font-size-2xl: 20px;
+$font-size-3xl: 24px;
+$font-size-4xl: 30px;
+
+$font-weight-regular: 400;
+$font-weight-normal: 400; // 别名，等同 regular
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+$line-height-tight: 1.25;
+$line-height-base: 1.5;       // 别名，等同 normal
+$line-height-normal: 1.5;
+$line-height-relaxed: 1.7;
+
+// === 间距（4px 基准） ===
+$space-1: 4px;
+$space-2: 8px;
+$space-3: 12px;
+$space-4: 16px;
+$space-5: 20px;
+$space-6: 24px;
+$space-8: 32px;
+$space-10: 40px;
+$space-12: 48px;
+$space-16: 64px;
+
+// === 圆角（6px 一致） ===
+$radius-sm: 4px;
+$radius-base: 6px;
+$radius-lg: 8px;
+$radius-full: 9999px;
+
+// === 阴影（克制 3 档） ===
+$shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.05);
+$shadow-base: 0 1px 3px 0 rgba(15, 23, 42, 0.08), 0 1px 2px 0 rgba(15, 23, 42, 0.04);
+$shadow-md: 0 4px 6px -1px rgba(15, 23, 42, 0.08), 0 2px 4px -2px rgba(15, 23, 42, 0.05);
+$shadow-lg: 0 10px 15px -3px rgba(15, 23, 42, 0.1), 0 4px 6px -4px rgba(15, 23, 42, 0.05);
+
+// === 动画（dial=2，最多 200ms） ===
+$duration-fast: 120ms;
+$duration-base: 200ms;
+$ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+// === 布局尺寸 ===
+$layout-header-height: 56px;
+$layout-sider-width: 220px;
+$layout-sider-collapsed: 64px;
+$layout-page-padding: 32px;

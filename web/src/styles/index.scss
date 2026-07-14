@@ -1,0 +1,81 @@
+// 全局样式入口
+// 1. 重置
+// 2. 把 Element Plus 主题色桥接到我们 token
+// 3. body / 滚动条 / 工具类
+
+:root {
+  --el-color-primary: #2563EB;
+  --el-color-primary-light-3: #60A5FA;
+  --el-color-primary-light-5: #93C5FD;
+  --el-color-primary-light-7: #BFDBFE;
+  --el-color-primary-light-8: #DBEAFE;
+  --el-color-primary-light-9: #EFF6FF;
+  --el-color-primary-dark-2: #1D4ED8;
+  --el-color-success: #10B981;
+  --el-color-warning: #F59E0B;
+  --el-color-danger: #EF4444;
+  --el-color-info: #0EA5E9;
+
+  --el-text-color-primary: #0F172A;
+  --el-text-color-regular: #334155;
+  --el-text-color-secondary: #64748B;
+  --el-text-color-placeholder: #94A3B8;
+  --el-text-color-disabled: #CBD5E1;
+
+  --el-border-color: #E2E8F0;
+  --el-border-color-light: #F1F5F9;
+  --el-border-color-lighter: #F1F5F9;
+  --el-border-color-extra-light: #F8FAFC;
+
+  --el-fill-color-blank: #FFFFFF;
+  --el-bg-color: #FFFFFF;
+  --el-bg-color-page: #F8FAFC;
+  --el-bg-color-overlay: #FFFFFF;
+}
+
+html, body, #app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: $font-family-base;
+  font-size: $font-size-base;
+  line-height: $line-height-normal;
+  color: $color-text-primary;
+  background: $color-bg-page;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+// 自定义滚动条（仅 webkit，工作台整体更克制）
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: $color-border-strong;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: $color-text-placeholder;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+// 工具类
+.mono { font-family: $font-family-mono; }
+.text-secondary { color: $color-text-secondary; }
+.text-mono { font-family: $font-family-mono; }
+
+// 全局 transition
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity $duration-base $ease-out;
+}
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}

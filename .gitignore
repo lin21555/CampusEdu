@@ -1,0 +1,32 @@
+# 后端
+backend/target/
+backend/.idea/
+backend/*.iml
+backend/*.log
+backend/hs_err_pid*.log
+
+# 前端
+web/node_modules/
+web/dist/
+web/.env.local
+web/.env.*.local
+web/npm-debug.log*
+web/yarn-debug.log*
+web/yarn-error.log*
+web/.pnpm-debug.log*
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# 环境
+.env
+*.local
+
+# 日志
+*.log
+logs/
